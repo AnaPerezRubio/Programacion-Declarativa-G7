@@ -1,0 +1,4 @@
+Fernando;900
+Fer;600
+Isa;600
+Fern;300
